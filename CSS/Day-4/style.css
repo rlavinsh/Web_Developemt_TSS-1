@@ -1,0 +1,158 @@
+h1 {
+  /* text-align: justify; */
+  /* text-decoration-line: underline;
+  text-decoration-color: red;
+  text-decoration-style: double;
+  text-decoration-thickness: 10px; */
+
+  /* text-decoration: underline red wavy; */
+
+  /* adding the shadow */
+  text-align: center;
+
+  /* text-shadow: 2px 2px 10px red; */
+  text-shadow:
+    -2px 0px 10px rgb(100, 100, 100),
+    2px 0px 10px rgb(100, 100, 100),
+    0px -2px 10px rgb(100, 100, 100),
+    0px 2px 10px rgb(100, 100, 100);
+
+  color: white;
+}
+
+p {
+  /* text-align: justify; */
+  /* text-align-last: center; */
+  /* direction: rtl; */
+  text-indent: 150px;
+  text-align: justify;
+  /* white-space: pre; */
+  /* letter-spacing: 3px; */
+  word-spacing: 10px;
+  line-height: 20px;
+  text-transform: capitalize;
+}
+
+span {
+  color: red;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+h2 {
+  text-align: right;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* 
+1.text-align
+
+The text-align property controls the horizontal alignment of text.
+
+Values:
+
+left – Aligns text to the left.
+
+right – Aligns text to the right.
+
+center – Aligns text to the center.
+
+justify – Adjusts text to align with both left and right edges.
+
+start – Aligns text according to the writing direction.
+
+end – Aligns text according to the writing direction.
+
+2.text-decoration
+
+The text-decoration property adds decorative lines to text.
+
+Values:
+
+none – Removes text decoration.
+
+underline – Adds a line below the text.
+
+overline – Adds a line above the text.
+
+line-through – Adds a line through the text.
+
+3. text-transform
+
+The text-transform property controls the capitalization of text.
+
+Values:
+
+uppercase – Converts text into capital letters.
+
+lowercase – Converts text into small letters.
+
+capitalize – Makes the first letter of each word capital.
+
+none – Keeps the original text transformation.
+
+
+4. text-indent
+
+The text-indent property specifies the indentation of the first line of a text block.
+
+Common values:
+
+Length values such as px, em and rem.
+
+Percentage values such as 5%.
+
+5.line-height
+
+The line-height property controls the vertical space between lines of text.
+
+Values:
+
+normal
+
+Number values such as 1.5 or 2.
+
+Length values such as px, em and rem.
+
+Percentage values.
+
+6.letter-spacing
+
+The letter-spacing property controls the space between individual characters.
+
+Values:
+
+normal
+
+Positive values such as 2px.
+
+Negative values such as -1px.
+
+7.8 word-spacing
+
+The word-spacing property controls the space between words.
+
+Values:
+
+normal
+
+Positive length values.
+
+Negative length values.
+
+8.text-shadow
+
+The text-shadow property adds a shadow effect to text.
+
+Values:
+
+Horizontal offset – Controls horizontal shadow position.
+
+Vertical offset – Controls vertical shadow position.
+
+Blur radius – Controls shadow softness.
+
+Color – Defines shadow color. */
