@@ -1,0 +1,38 @@
+p {
+  /* background-color: orange; */
+  /* background-image: url("https://cdn.pixabay.com/photo/2015/06/03/13/38/plymouth-796441_1280.jpg"); */
+  /* background-repeat: no-repeat; */
+  /* background-size: 200px 300px; */
+  /* background-position: bottom center; */
+  /* background-size: cover; */
+  /* height: 100vh; */
+  /* background-attachment: fixed; */
+}
+div {
+  /* font-size: 10px; */
+  width: 100px;
+}
+
+/* body {
+  width: 70%;
+  height: 500px;
+  border: 1px solid black;
+} */
+
+p {
+  /* border: 1px solid black;
+  width: 900px; */
+  /* font-size: 20px; */
+
+  /* border: 2px solid black;
+  width: 100%; */
+
+  font-size: 1em;
+  width: 4em;
+}
+
+/* absolute units -> fixed values
+relative units */
+/* %	Relative to the parent element 
+	Relative to the font-size of the element (2em means 2 times the size of the current font)
+*/
