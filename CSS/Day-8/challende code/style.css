@@ -1,0 +1,34 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(228, 212, 194);
+}
+
+h1 {
+  text-align: center;
+}
+
+.product {
+  width: 220px;
+  height: 200px;
+  background-color: white;
+  padding: 20px;
+  margin: 15px;
+  border-radius: 15px;
+  display: inline-block;
+}
+
+.product h2 {
+  color: rgb(18, 151, 203);
+}
+
+.product span {
+  display: inline-block;
+  width: 100%;
+  height: 40px;
+  text-align: center;
+  padding: 10px;
+  background-color: orange;
+}
