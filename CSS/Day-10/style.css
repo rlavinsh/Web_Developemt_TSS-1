@@ -1,0 +1,49 @@
+.box {
+  height: 200px;
+  width: 200px;
+  border: 2px solid black;
+  padding: 10px;
+  margin: 10px;
+  font-size: 25px;
+  font-weight: bold;
+  position: relative;
+}
+
+.box1 {
+  background-color: orange;
+  z-index: 1;
+}
+
+.box2 {
+  background-color: red;
+  left: 30px;
+  bottom: 100px;
+  z-index: 6;
+}
+
+.box3 {
+  background-color: green;
+  bottom: 200px;
+  left: 60px;
+  z-index: 5;
+}
+
+#image1 {
+  margin-right: 15px;
+  float: left;
+  height: 500px;
+}
+
+#image2 {
+  float: right;
+  height: 600px;
+}
+.footer {
+  height: 40px;
+  border: 2px solid black;
+  padding: 10px;
+  background-color: orange;
+  clear: both;
+}
+
+/* Air@44239 */
